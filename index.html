@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Skimmer</title>
+<meta name="claude:search" content="Hemsida för en liten svensk marknadsföringsstudio som hjälper mindre företag med annonsering, sociala medier, hemsida och mejl. Solblekt himmelsblå hero med ordet skimmer i pärlemor, glittrande vitt stoft och filmkorn, tjänster, paket med priser, arbetsgång och kontakt. Liknar en byråsajt eller landningssida.">
+<meta name="description" content="Studio Skimmer hjälper mindre företag att synas: annonsering, sociala medier, hemsida och mejl. Personligt, konkret och utan byråkrångel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,50;1,9..144,300..700,50&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE a small, personal studio: calm, assured, a touch of diva in the details
+   IDEA "skimmer": light caught on pearl under a clear 70s summer sky, shot on film
+   PICTURE the wordmark in mother-of-pearl against sky blue, white dust and a few star glints drifting, film grain over everything
+   COLOUR sky blue hero, sun-bleached linen ground, ink text, deep sky as accent
+   TYPE Fraunces headings (hero + wordmark stay Bodoni Moda) + Jost text (geometric, 70s fashion-magazine pairing)
+   LAYOUT full-bleed sky hero with the wordmark; linen sections below */
+:root{color-scheme:light;--sky:#2a78a8;--sky2:#5c9dc0;--himmel:#2f7fae;--linne:#ebe3d1;--linne2:#e2d8c2;--ink:#1d2a2c;--mute:#566260;--pearl:#fffaf0;--line:rgba(29,42,44,.14);--card:rgba(255,250,240,.55)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--linne);color:var(--ink);font:16.5px/1.6 "Jost",system-ui,sans-serif;overflow-x:clip}
+/* film grain over the whole page */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.16;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(56px,7vw,110px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:400;font-variation-settings:"SOFT" 50;letter-spacing:-.015em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.4vw,54px)}
+h3{font-size:25px;font-weight:500}
+h2 em,h1 em{font-style:italic;color:var(--himmel)}
+p{margin:0}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:36em}
+nav{position:fixed;inset:0 0 auto 0;z-index:20;transition:background .3s,border-color .3s;border-bottom:1px solid transparent;color:var(--pearl)}
+nav.solid{background:color-mix(in srgb,var(--linne) 90%,transparent);backdrop-filter:blur(8px);border-color:var(--line);color:var(--ink)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:14px max(5vw,16px)}
+.logo{font-family:"Bodoni Moda",serif;font-size:24px;font-weight:500;text-decoration:none;opacity:0;transition:opacity .3s}
+nav.solid .logo{opacity:1}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px 24px;margin:0;padding:0}
+nav ul a{text-decoration:none;font-size:15px;opacity:.85}
+nav ul a:hover,nav ul a:focus-visible{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px/1 "Jost",sans-serif;text-decoration:none;border:1px solid var(--line);cursor:pointer;background:transparent;color:var(--ink)}
+.btn.main{background:var(--ink);color:var(--pearl);border-color:var(--ink)}
+.btn:hover{filter:brightness(1.12)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--himmel);outline-offset:3px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+/* hero */
+.hero{position:relative;min-height:min(100svh,980px);display:grid;align-content:end;overflow:hidden;background:linear-gradient(180deg,#2a78a8 0%,#5c9dc0 62%,#b3ccd2 100%);color:var(--pearl);padding:0 max(5vw,16px) clamp(40px,6vw,72px)}
+.hero svg.sky{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:28%;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(179,204,210,0) 0%,rgba(179,204,210,.55) 55%,#b3ccd2 100%)}
+.hero .inner{position:relative;z-index:2;max-width:1240px;width:100%;margin:0 auto;display:grid;gap:22px;justify-items:center;text-align:center}
+.hero h1{font-family:"Bodoni Moda",Georgia,serif;font-variation-settings:normal;font-size:clamp(30px,3.6vw,46px);font-weight:400;color:var(--pearl)}
+.hero h1 em{color:var(--pearl)}
+.hero .lead{color:rgba(255,250,240,.9);max-width:32em}
+.hero .btn{border-color:rgba(255,250,240,.6);color:var(--pearl)}
+.hero .btn.main{background:var(--pearl);color:var(--ink);border-color:var(--pearl)}
+.strip{background:var(--linne2);border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px 32px}
+.strip b{display:block;font-family:"Fraunces",serif;font-weight:500;font-style:italic;font-size:26px;color:var(--himmel)}
+.strip span{color:var(--mute);font-size:15px}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 56px;align-items:end;margin-bottom:40px}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.svc div{background:var(--linne);padding:28px;display:grid;gap:10px;align-content:start}
+.svc svg{width:40px;height:40px}
+.svc p{color:var(--mute)}
+.pk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.pk article{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.pk article.hl{background:linear-gradient(180deg,#2a78a8,#4f93b9);color:var(--pearl);border-color:transparent}
+.pk article.hl ul,.pk article.hl .when,.pk article.hl .price small{color:rgba(255,250,240,.85)}
+.pk article.hl .tag{color:var(--pearl)}
+.pk .pills{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.pill{font-family:"Jost",sans-serif;text-transform:uppercase;letter-spacing:.22em;font-size:10.5px;font-weight:600;padding:5px 11px 4px;border-radius:999px;border:1px solid var(--himmel);color:var(--himmel)}
+.pill.run{background:var(--himmel);color:var(--pearl)}
+.pk article.hl .pill{border-color:var(--pearl);background:var(--pearl);color:var(--himmel)}
+.pk .tag{font-size:13px;color:var(--himmel);font-weight:600}
+.pk .price{font-family:"Fraunces",serif;font-size:32px;line-height:1;white-space:nowrap}
+.pk .price small{font-family:"Jost",sans-serif;font-size:14px;color:var(--mute)}
+.pk ul{margin:0;padding-left:18px;color:var(--mute);display:grid;gap:6px;font-size:15px}
+.pk .when{margin-top:auto;font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px}
+.pk article.hl .when{border-color:rgba(255,250,240,.3)}
+.note{margin-top:18px;color:var(--mute);font-size:14px}
+.how{background:linear-gradient(180deg,#b3ccd2 0%,#bcd0d2 12%,#c8d5d0 26%,#d5dacd 42%,#e0dfd0 60%,var(--linne) 82%);margin-top:-1px;padding-bottom:clamp(24px,3vw,40px)}
+.how + #paket{padding-top:clamp(24px,3vw,40px)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s;list-style:none;margin:0;padding:0}
+.steps li{counter-increment:s;display:grid;grid-template-rows:auto auto 1fr;gap:10px;padding:26px 24px 28px;background:rgba(255,250,240,.6);border:1px solid rgba(47,127,174,.22);border-radius:22px;box-shadow:0 14px 34px -26px rgba(42,120,168,.55)}
+.steps .ic{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.steps .ic svg{width:52px;height:52px;padding:13px;border-radius:50%;background:linear-gradient(180deg,#2a78a8,#5c9dc0);color:var(--pearl);overflow:visible}
+.steps .ic::after{content:"0" counter(s);font-family:"Jost",sans-serif;letter-spacing:.3em;font-size:11.5px;font-weight:500;color:var(--himmel)}
+.steps h3{font-size:24px}
+.steps p{color:var(--mute);font-size:15.5px}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px 64px;align-items:center}
+.port{aspect-ratio:4/5;border-radius:24px;overflow:hidden;position:relative}
+.port svg{position:absolute;inset:0;width:100%;height:100%}
+.about .txt{display:grid;gap:18px}
+.about .txt p{color:var(--mute)}
+.about ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.about li{padding-left:24px;position:relative}
+.about li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-40 -60 80 120'%3E%3Cpath d='M0-60C4-12 12-4 40 0C12 4 4 12 0 60C-4 12-12 4-40 0C-12-4-4-12 0-60Z' fill='%232f7fae'/%3E%3C/svg%3E") center/contain no-repeat}
+@media(max-width:760px){.contact .box{grid-template-columns:minmax(0,1fr)!important}}
+.contact .box{position:relative;overflow:hidden;background:linear-gradient(180deg,#2a78a8,#6aa5c3);color:var(--pearl);border-radius:28px;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px 56px;align-items:center}
+.contact h2 em{color:var(--pearl)}
+.contact .lead{color:rgba(255,250,240,.88)}
+.contact .mail{font-family:"Fraunces",serif;font-style:italic;font-size:clamp(22px,2.8vw,34px);word-break:break-word}
+.contact .act{display:grid;gap:14px;justify-items:start}
+.contact .btn{border-color:rgba(255,250,240,.6);color:var(--pearl)}
+.contact .btn.main{background:var(--pearl);color:var(--ink)}
+.copied{font-size:14px;min-height:1.4em}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.feature{position:relative;min-height:clamp(420px,62vw,820px);display:grid;align-items:center;overflow:hidden;background:var(--linne)}
+.feature img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 50%;-webkit-mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.6) 9%,#000 20%,#000 80%,rgba(0,0,0,.6) 91%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.6) 9%,#000 20%,#000 80%,rgba(0,0,0,.6) 91%,transparent 100%)}
+.feature .ftxt{position:relative;max-width:1240px;width:100%;margin:0 auto;padding:0 max(5vw,16px);display:grid;gap:18px}
+.feature .ftxt>*{max-width:26rem}
+.feature h2{font-size:clamp(44px,6vw,84px)}
+.feature p{color:#2b3a3d;font-size:clamp(17px,1.5vw,19px)}
+.kicker{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.cards figure{margin:0;display:grid;gap:16px;align-content:start}
+.cards .ph{aspect-ratio:4/5;border-radius:18px;overflow:hidden}
+.cards img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.cards figure:hover img{transform:scale(1.04)}
+.cards figcaption{display:grid;gap:8px}
+.cards p,.more p{color:var(--mute)}
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 40px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+.more div{display:grid;gap:6px}
+.port img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:980px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cards,.more{grid-template-columns:minmax(0,1fr)}.feature{display:flex;flex-direction:column;min-height:0;background:linear-gradient(180deg,var(--linne) 0,#8cb4c7 140px,#a9c3cc 60%,var(--linne) 100%)}.feature .ftxt{padding-top:48px;padding-bottom:8px}.feature img{position:relative;inset:auto;height:auto;aspect-ratio:1/1;object-position:72% 50%;order:2;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 22%,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 22%,#000 70%,transparent 100%)}}
+.caps{font-family:"Jost",sans-serif;text-transform:uppercase;letter-spacing:.3em;font-weight:500;font-size:12.5px}
+.arches .ah{text-align:center;margin:0 auto clamp(36px,5vw,64px);font-size:clamp(36px,5vw,64px)}
+.arow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,2vw,28px);align-items:end}
+.arow figure{margin:0;display:grid;gap:16px;justify-items:center;text-align:center}
+.arow img{width:100%;height:auto;aspect-ratio:3/4.4;object-fit:cover;border-radius:999px 999px 10px 10px;display:block}
+.arow .mid img{aspect-ratio:3/5}
+.arow figcaption{display:grid;gap:6px}
+.arow .caps{color:var(--himmel);font-size:11.5px}
+.arow b{font-family:"Fraunces",serif;font-weight:500;font-size:clamp(17px,1.6vw,21px);line-height:1.15}
+.afoot{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px 40px;align-items:center;margin-top:clamp(40px,5vw,64px);padding-top:28px;border-top:1px solid var(--line)}
+.aw{font-family:"Bodoni Moda",serif;font-size:28px;font-weight:500}
+.afoot .mail{text-decoration:none;justify-self:center}
+@media(max-width:860px){.arow{grid-template-columns:repeat(2,minmax(0,1fr))}.arow .mid{grid-column:1/-1;width:min(60%,280px);justify-self:center;order:-1}.afoot{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}}
+@media(max-width:980px){.pk{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.head,.about .wrap,.contact .box{grid-template-columns:minmax(0,1fr)}.port{aspect-ratio:4/5}nav ul li:not(:last-child){display:none}}
+@media(max-width:600px){.pk,.steps,.svc{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Paket som rader (vald 2026-12-08) */
+.v6 .list{border-top:1px solid var(--ink)}
+.v6 details{border-bottom:1px solid var(--line);padding:0 clamp(14px,2.4vw,30px);border-radius:0;transition:background .35s,color .35s,border-radius .35s}
+.v6 details[open]{background:linear-gradient(180deg,#2a78a8,#4f93b9);color:var(--pearl);border-radius:24px;border-color:transparent;margin:6px 0}
+.v6 details[open] .n,.v6 details[open] h3,.v6 details[open] .price small{color:var(--pearl)}
+.v6 details[open] .body ul{color:rgba(255,250,240,.88)}
+.v6 details[open] .pill{border-color:var(--pearl);background:var(--pearl);color:var(--himmel)}
+.v6 details[open] .pm{background:var(--pearl);color:var(--himmel);border-color:var(--pearl)}
+.v6 summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:70px minmax(0,1fr) auto 40px;gap:20px;align-items:center;padding:22px 0}
+.v6 summary::-webkit-details-marker{display:none}
+.v6 .n{font-family:"Fraunces",serif;font-style:italic;font-size:40px;color:var(--himmel);line-height:1}
+.v6 h3{font-size:clamp(34px,5vw,68px);transition:color .2s}
+.v6 details:not([open]) summary:hover h3{color:var(--himmel);font-style:italic}.v6 details[open] h3{font-style:italic}
+.v6 .price{font-size:clamp(20px,2.2vw,28px);text-align:right}
+.v6 .pm{width:40px;height:40px;border-radius:50%;border:1px solid var(--ink);display:grid;place-items:center;font-size:20px;transition:transform .3s}
+.v6 details[open] .pm{transform:rotate(45deg)}
+.v6 .body{display:grid;grid-template-columns:70px minmax(0,1fr) 300px;gap:20px;padding:0 0 28px}
+.v6 .body ul{padding-left:18px;color:var(--mute);display:grid;gap:4px;align-content:start}
+.v6 .body img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px}
+.v6 .body .pill{margin-bottom:14px}
+.v6 .focus{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:16px}
+.v6 .focus .caps{font-size:10.5px;letter-spacing:.28em;margin-right:6px;color:var(--himmel)}
+.v6 .fp{font-size:13.5px;padding:5px 13px 4px;border-radius:999px;border:1px solid rgba(29,42,44,.25);white-space:nowrap}
+.v6 details[open] .focus .caps{color:rgba(255,250,240,.8)}
+.v6 details[open] .fp{border-color:rgba(255,250,240,.55);background:rgba(255,250,240,.12)}
+@media(max-width:980px){.v6 .body{grid-template-columns:70px minmax(0,1fr)}.v6 .body img{grid-column:2}}
+@media(max-width:700px){.v6 summary{grid-template-columns:40px minmax(0,1fr) 36px;gap:12px}.v6 summary .price{grid-column:2;grid-row:2;text-align:left}.v6 .n{font-size:28px}.v6 .pm{width:36px;height:36px;grid-column:3;grid-row:1}.v6 .body{grid-template-columns:minmax(0,1fr)}.v6 .body img{grid-column:1}}
+.v6 .price{font-family:"Fraunces",serif;line-height:1;white-space:nowrap}.v6 .price small{font-family:"Jost",sans-serif;font-size:14px;color:var(--mute)}.v6 h3{line-height:1.05}
+/* Om Freddie – blått kort (vald 2026-12-08) */
+.omk .card{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);border-radius:28px;overflow:hidden;background:linear-gradient(180deg,#2a78a8,#5c9dc0);color:var(--pearl)}
+.omk .card img{position:absolute;left:0;top:0;width:50%;height:100%;object-fit:cover;object-position:52% 68%;-webkit-mask-image:linear-gradient(90deg,#000 0%,#000 66%,rgba(0,0,0,.5) 84%,transparent 100%);mask-image:linear-gradient(90deg,#000 0%,#000 66%,rgba(0,0,0,.5) 84%,transparent 100%)}
+.omk .card::before{content:"";grid-column:1;min-height:520px}
+.omk .card .txt{grid-column:2;position:relative}
+.omk .card .txt{padding:clamp(28px,4vw,56px)}
+.omk .card h2 em{color:var(--pearl)}
+.omk .card .txt p{color:rgba(255,250,240,.88)}
+.omk .tags{display:flex;flex-wrap:wrap;gap:8px}
+.omk .tags span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;padding:6px 12px 5px;border-radius:999px;border:1px solid rgba(255,250,240,.55)}
+.omk ul.st{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.omk ul.st li{padding-left:24px;position:relative}
+.omk ul.st li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-40 -60 80 120'%3E%3Cpath d='M0-60C4-12 12-4 40 0C12 4 4 12 0 60C-4 12-12 4-40 0C-12-4-4-12 0-60Z' fill='%23fffaf0'/%3E%3C/svg%3E") center/contain no-repeat}
+.omk .txt{display:grid;gap:18px;align-content:start}
+.omk .caps{font-size:11.5px}
+@media(max-width:860px){.omk .card{grid-template-columns:minmax(0,1fr)} .omk .card img{width:100%;height:340px;object-position:50% 30%;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)} .omk .card::before{min-height:280px} .omk .card .txt{grid-column:1}}
+.uxbadge{position:fixed;left:14px;bottom:14px;z-index:60;display:flex;gap:10px;align-items:center;background:var(--ink);color:var(--pearl);border-radius:999px;padding:8px 14px;font:500 12px/1 "Jost",sans-serif;letter-spacing:.18em;text-transform:uppercase;box-shadow:0 10px 30px -12px rgba(0,0,0,.5)}
+.uxbadge a{color:var(--pearl);text-decoration:none;opacity:.75}.uxbadge a:hover{opacity:1}.navcta{font:600 12px/1 "Jost",sans-serif;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;padding:12px 18px;border-radius:999px;border:1px solid currentColor;transition:background .2s,color .2s}
+nav.solid .navcta{background:var(--ink);color:var(--pearl);border-color:var(--ink)}
+nav .wrap{flex-wrap:nowrap}nav ul{flex:1;justify-content:flex-end;margin-right:18px}
+@media(max-width:760px){.navcta{padding:10px 14px;font-size:11px}nav ul{display:none}}
+.goal{padding:clamp(28px,3.6vw,44px);border-radius:26px;background:rgba(255,250,240,.6);border:1px solid rgba(47,127,174,.22);margin-bottom:clamp(28px,4vw,48px);display:grid;gap:18px}
+.goal h3{font-size:clamp(26px,2.6vw,34px)}
+.goal .chips{display:flex;flex-wrap:wrap;gap:10px}
+.goal button{font:500 15px/1 "Jost",sans-serif;padding:14px 20px;border-radius:999px;border:1px solid rgba(29,42,44,.25);background:transparent;color:var(--ink);cursor:pointer;transition:all .2s}
+.goal button:hover{border-color:var(--himmel);color:var(--himmel)}
+.goal button[aria-pressed="true"]{background:linear-gradient(180deg,#2a78a8,#4f93b9);color:var(--pearl);border-color:transparent}
+.goal .ans{color:var(--mute);min-height:1.6em}
+.goal .ans b{color:var(--himmel);font-weight:500}
+.v6 .rec{font:600 10px/1 "Jost",sans-serif;letter-spacing:.22em;text-transform:uppercase;padding:6px 10px 5px;border-radius:999px;background:var(--pearl);color:var(--himmel);margin-left:14px;vertical-align:middle}
+.v6 h3{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.faq{max-width:900px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:18px;align-items:center;padding:20px 0;font:400 clamp(20px,2vw,24px)/1.25 "Fraunces",serif}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:300 26px/1 "Jost";color:var(--himmel);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{color:var(--mute);padding:0 0 20px;max-width:46em}
+.fab{position:fixed;right:18px;bottom:18px;z-index:55;display:flex;align-items:center;gap:12px;padding:10px 10px 10px 20px;border-radius:999px;background:var(--ink);color:var(--pearl);text-decoration:none;box-shadow:0 18px 40px -18px rgba(0,0,0,.55);transform:translateY(160%);transition:transform .4s}
+.fab.show{transform:none}
+.fab small{font:500 11px/1.2 "Jost";letter-spacing:.2em;text-transform:uppercase;opacity:.75;display:block}
+.fab b{font:400 18px/1.1 "Fraunces",serif;display:block}
+.fab span.go{width:42px;height:42px;border-radius:50%;background:var(--pearl);color:var(--ink);display:grid;place-items:center;font-size:18px}
+@media(max-width:760px){.fab{left:12px;right:12px;justify-content:space-between}.uxbadge{bottom:auto;top:70px;left:10px}}
+
+.contact .box{padding:clamp(32px,6vw,88px);min-height:clamp(320px,34vw,460px)}
+.contact h2{font-size:clamp(38px,5vw,68px)}
+.contact .lead{font-size:clamp(17px,1.5vw,20px);max-width:30em}
+</style>
+</head>
+<body>
+<nav aria-label="Huvudmeny" id="nav"><div class="wrap">
+  <a class="logo" href="#top">Studio Skimmer</a>
+  <ul>
+    <li><a href="#hur-s" onclick="document.querySelector('.how').scrollIntoView({behavior:'smooth'});return false">Så funkar det</a></li>
+    <li><a href="#paket">Paket</a></li>
+    <li><a href="#om">Om Freddie</a></li>
+    <li><a href="#tjanster">Tjänster</a></li>
+    <li><a href="#fragor">Frågor</a></li>
+    <li><a href="#kontakt">Kontakt</a></li>
+  </ul>
+  <a class="navcta" href="mailto:freddie@studioskimmer.se?subject=Genomlysning">Boka genomlysning</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <svg class="sky" id="sky" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Studio Skimmer: ordet skimmer i pärlemor mot en klar himmel, med glittrande stoft"></svg>
+  <div class="inner">
+    <h1>Få ditt företag att <em>stråla</em>.</h1>
+    <p class="lead">Marknadsföring för alla. Vi hjälper nya kunder att hitta dig, och får dem du redan har att stanna kvar.</p>
+    <div class="ctas"><a class="btn main" href="#kontakt">Låt oss sammanstråla</a><a class="btn" href="#tjanster">Våra tjänster &amp; paket</a></div>
+  </div>
+</header>
+
+<section class="band how" aria-labelledby="hur"><div class="wrap">
+  <div class="head"><h2 id="hur">Så <em>går</em> det till</h2><p class="lead">Ett enkelt upplägg, så att du vet vad som händer och när.</p></div>
+  <ol class="steps">
+    <li><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg></div><h3>Genomlysning</h3><p>Jag går igenom hemsida, sociala medier, annonser och mejl och hittar de tio saker som ger mest.</p></li>
+    <li><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></div><h3>Plan</h3><p>Vi ses en timme. Du får en plan för de kommande tre månaderna, med fast pris.</p></li>
+    <li><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c.6 5.2 2.3 6.9 9.5 9.5-7.2 2.6-8.9 4.3-9.5 9.5-.6-5.2-2.3-6.9-9.5-9.5 7.2-2.6 8.9-4.3 9.5-9.5z"/></svg></div><h3>Vi kör</h3><p>Jag skapar, publicerar och optimerar. Du godkänner det viktiga och lägger tiden på din verksamhet.</p></li>
+    <li><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16l4-5 3 3 5-6"/></svg></div><h3>Rapport</h3><p>Varje månad får du en kort rapport: vad som gav kunder, vad vi ändrar och nästa steg.</p></li>
+  </ol>
+</div></section>
+
+<section class="band" id="paket"><div class="wrap">
+  <div class="head">
+    <h2>Fyra sätt att <em>börja</em></h2>
+    <p class="lead">Börja med en genomlysning, så vet vi var din marknadsföring ger mest. Genomlysningen dras av om du går vidare med ett månadspaket.</p>
+  </div>
+  <div class="v6"><div class="list" id="pk"></div></div>
+  <p class="note">Alla priser exklusive moms. Annonsbudget betalas direkt till Meta och Google och ingår inte.</p>
+</div></section>
+
+<section class="feature" aria-labelledby="glans">
+  <img src="bilder/pelare.jpg" alt="En marmorpelare med en stor vallmoröd rosett på en solig sanddyn under klarblå himmel" loading="lazy" width="2000" height="1116">
+  <div class="ftxt"><p class="kicker">Studio Skimmer</p><h2 id="glans">Glans i <em>doser</em>.</h2><p>Det som får folk att stanna upp är sällan det som skriker högst. Det är den enda detaljen som glänser. Den hittar vi i ditt företag.</p></div>
+</section>
+
+<!-- Remsan "Det vi erbjuder" är borttagen tills vidare (Freddie 2026-12-08):
+<section class="band strip" aria-label="Det vi erbjuder"><div class="wrap">
+  <div><b>Annonser</b><span>Meta och Google, till rätt folk.</span></div>
+  <div><b>Sociala medier</b><span>Innehåll, reels och tävlingar.</span></div>
+  <div><b>Hemsida</b><span>Snabb, snygg och lätt att hitta.</span></div>
+  <div><b>Mejl och CRM</b><span>Nyhetsbrev och automatiska flöden.</span></div>
+  <div><b>Kampanjer</b><span>Från idé till rapport.</span></div>
+</div></section>
+-->
+
+
+
+
+
+
+<section class="band omk" id="om"><div class="wrap">
+  <div class="card">
+    <img src="bilder/byst.jpg" alt="Marmorbyst med vita duvor" width="1000" height="1250" loading="lazy">
+    <div class="txt">
+      <span class="caps">Om Freddie</span>
+      <h2>Hej, jag heter <em>Freddie</em></h2>
+      <div class="tags"><span>Grafisk design</span><span>Mejl</span><span>Produktdesign</span><span>Sociala medier</span><span>Annonsering</span><span>Kampanjer</span></div>
+      <p>Jag började bakom kulisserna i tv, med Let's Dance och Paradise Hotel, och stod senare framför kameran i bland annat Melodifestivalen. Där lärde jag mig hur man fångar uppmärksamhet och håller kvar den.</p>
+      <p>I dag driver jag den digitala marknadsföringen för en internationell e-handlare som omsätter över 100 miljoner. Samma arbete gör jag nu även för mindre företag:</p>
+      <ul class="st"><li>Kampanjer från brief till rapport</li><li>Sociala medier, innehåll och tävlingar</li><li>Nyhetsbrev och automatiska mejlflöden</li><li>Annonsering och uppföljning</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="tjanster"><div class="wrap">
+  <div class="head">
+    <h2>Studion som sköter <em>allt</em> åt dig.</h2>
+    <p class="lead">Hemsidan, sociala medier, annonserna och mejlen till dina kunder. Vi tar hand om allt, så att du kan lägga tiden på ditt företag.</p>
+  </div>
+  <div class="cards">
+    <figure><div class="ph"><img src="bilder/byst.jpg" alt="Marmorbyst mot blå himmel med vita duvor som flyger runt" loading="lazy" width="1000" height="1250"></div><figcaption><h3>Annonsering</h3><p>Meta- och Google-annonser som når rätt personer, med spårning som visar vad varje krona gav.</p></figcaption></figure>
+    <figure><div class="ph"><img src="bilder/spegel.jpg" alt="Person i linneskjorta i grunt hav som håller en rund spegel" loading="lazy" width="1000" height="1250"></div><figcaption><h3>Sociala medier</h3><p>Innehållsplan, inlägg och reels för Instagram, Facebook och TikTok. Tävlingar som faktiskt ger följare.</p></figcaption></figure>
+    <figure><div class="ph"><img src="bilder/parla.jpg" alt="En jättepärla på en marmorpiedestal i strandkanten" loading="lazy" width="1000" height="1250"></div><figcaption><h3>Hemsida</h3><p>Snabba, snygga sidor som är lätta att hitta på Google och lätta att handla eller boka på.</p></figcaption></figure>
+    <figure><div class="ph"><img src="bilder/kuvert.jpg" alt="Ett kuvert av satin som svävar över ett vallmofält" loading="lazy" width="1000" height="1250"></div><figcaption><h3>Mejl och CRM</h3><p>Nyhetsbrev och automatiska flöden: välkomstmejl, påminnelser om kundvagnen och tack efter köp.</p></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band" id="fragor" style="padding-top:clamp(24px,3vw,40px)"><div class="wrap">
+  <div class="head"><h2>Vanliga <em>frågor</em></h2></div>
+  <div class="faq">
+    <details><summary>Var ska jag börja?</summary><p>Med en genomlysning för 3 900 kr. Du får de tio saker som ger mest, och genomlysningen dras av om du går vidare med ett månadspaket.</p></details>
+    <details><summary>Binder jag mig länge?</summary><p>Löpande paket tecknas tre månader i taget.</p></details>
+    <details><summary>Ingår annonsbudgeten?</summary><p>Nej. Annonsbudget betalas direkt till Meta och Google, så du ser exakt vart pengarna går.</p></details>
+    <details><summary>Vad kostar det?</summary><p>Genomlysning 3 900 kr, Kom igång från 12 000 kr, Synlighet från 6 000 kr i månaden och Tillväxt från 12 000 kr i månaden. Alla priser exklusive moms.</p></details>
+  </div>
+</div></section>
+
+<section class="band contact" id="kontakt" style="padding-top:clamp(24px,3vw,40px)"><div class="wrap">
+  <div class="box">
+    <div style="display:grid;gap:16px">
+      <h2>Ska vi få ditt företag att <em>stråla</em>?</h2>
+      <p class="lead">Två som strålar var för sig kan stråla mer tillsammans. Berätta med några rader om ditt företag, så hör jag av mig inom ett dygn och föreslår en tid där vi kan sammanstråla. Första pratstunden är kostnadsfri.</p>
+    </div>
+    <div class="act">
+      <span class="mail">freddie@studioskimmer.se</span>
+      <div class="ctas"><a class="btn main" href="mailto:freddie@studioskimmer.se?subject=L%C3%A5t%20oss%20sammanstr%C3%A5la">Låt oss sammanstråla</a><button class="btn" id="cp2" type="button">Kopiera adressen</button></div>
+      <span class="copied" id="cpm2" aria-live="polite"></span>
+    </div>
+  </div>
+</div></section>
+
+<section class="band arches" id="kontaktrad" style="padding-top:0"><div class="wrap">
+  <div class="afoot"><span class="aw">Studio Skimmer</span><a class="caps mail" href="mailto:freddie@studioskimmer.se">freddie@studioskimmer.se</a><div class="ctas"><a class="btn main" href="mailto:freddie@studioskimmer.se?subject=Genomlysning">Hör av dig</a><button class="btn" id="cp" type="button">Kopiera adressen</button></div></div>
+  <span class="copied" id="cpm" aria-live="polite"></span>
+</div></section>
+
+<footer class="band" style="padding-block:28px"><div class="wrap">
+  <span>Studio Skimmer · Fredrik Svensson · Marknadsföring för mindre företag</span>
+  <span>freddie@studioskimmer.se</span>
+</div></footer>
+
+<script>
+{
+const P=[
+ {n:"Genomlysning",k:"Engång",p:"3 900 kr",u:"",img:"parla",f:["Förbättringar","Åtgärder"],s:"Vi går igenom allt och säger vad som ger mest.",l:["Genomgång av hemsida, Google-profil, sociala medier, annonser och mejl","Tio prioriterade åtgärder","45 minuters genomgång"]},
+ {n:"Kom igång",k:"Engång",p:"från 12 000 kr",u:"",img:"kuvert",f:["Tracking","Kundkonvertering","Nya kunder","CRM"],s:"Grunderna på plats, en gång för alla.",l:["Google-profil och Meta Business","Spårning med pixel och GA4","Nyhetsbrevsformulär och välkomstmejl","Inläggsplan för en månad"]},
+ {n:"Synlighet",k:"Löpande",p:"från 6 000 kr",u:"/mån",img:"spegel",f:["Sociala medier","Nyhetsbrev","Kampanjer","Lojalitet"],h:1,s:"Inlägg, nyhetsbrev och kampanjer varje månad.",l:["8–12 inlägg i månaden","Ett nyhetsbrev i månaden","En kampanj eller tävling per kvartal","Månadsrapport"]},
+ {n:"Tillväxt",k:"Löpande",p:"från 12 000 kr",u:"/mån",img:"byst",f:["Annonser","Nya kunder","Automation","Skalning"],s:"Allt i Synlighet, plus annonser och mejlflöden.",l:["Allt i Synlighet","Meta- och Google-annonser","Automatiska mejlflöden","Kampanjplanering"]}
+];
+const pill=x=>`<span class="pill ${x.k==='Löpande'?'run':''}">${x.k}</span>`;
+const price=x=>`${x.p}${x.u?` <small>${x.u}</small>`:''}`;
+const li=x=>x.l.map(i=>`<li>${i}</li>`).join('');
+document.getElementById('pk').innerHTML=P.map((x,i)=>`<details ${i===0?'open':''}><summary><span class="n">0${i+1}</span><h3>${x.n}</h3><span class="price">${price(x)}</span><span class="pm" aria-hidden="true">+</span></summary><div class="body"><span></span><div>${pill(x)}<div class="focus"><span class="caps">Fokus på</span>${x.f.map(t=>`<span class="fp">${t}</span>`).join('')}</div><ul>${li(x)}</ul></div><img src="bilder/${x.img}.jpg" alt="" width="1000" height="1250" loading="lazy"></div></details>`).join('');
+
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const anim=s=>reduce?'':s;
+const STAR='M0-60C4-12 12-4 40 0C12 4 4 12 0 60C-4 12-12 4-40 0C-12-4-4-12 0-60Z';
+const rng=seed=>{let s=seed;return()=>(s=s*16807%2147483647)/2147483647};
+
+/* fine white dust that drifts and twinkles */
+const dust=(n,seed,box)=>{const r=rng(seed);let o='';for(let i=0;i<n;i++){const x=box[0]+r()*(box[2]-box[0]),y=box[1]+r()*(box[3]-box[1]),rad=.5+r()*r()*1.6,d=5+r()*9,b=-r()*d,dx=(r()*30-15).toFixed(0),dy=(-10-r()*40).toFixed(0),pk=(.35+r()*.65).toFixed(2);o+=`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${rad.toFixed(2)}" fill="#fff" opacity="${reduce?(pk*.6).toFixed(2):0}">${anim(`<animate attributeName="opacity" values="0;${pk};${(pk*.3).toFixed(2)};${pk};0" dur="${d.toFixed(1)}s" begin="${b.toFixed(1)}s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;${dx} ${dy}" dur="${d.toFixed(1)}s" begin="${b.toFixed(1)}s" repeatCount="indefinite"/>`)}</circle>`}return o};
+/* a few white star glints */
+const glints=(n,seed,box,smin,smax)=>{const r=rng(seed);let o='';for(let i=0;i<n;i++){const x=box[0]+r()*(box[2]-box[0]),y=box[1]+r()*(box[3]-box[1]),sc=smin+r()*(smax-smin),d=1.8+r()*2.8,b=-(r()*d*3);o+=`<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)})"><g transform="scale(${reduce?(sc*.6).toFixed(3):0})">${anim(`<animateTransform attributeName="transform" type="scale" values="0;0;${sc.toFixed(3)};${(sc*.75).toFixed(3)};0" keyTimes="0;.15;.4;.6;1" dur="${d.toFixed(2)}s" begin="${b.toFixed(2)}s" repeatCount="indefinite"/>`)}<path d="${STAR}" fill="#fffdf6"/></g></g>`}return `<g filter="url(#glow)">${o}</g>`};
+
+/* hero: sky, dust, wordmark in mother-of-pearl with breathing halation, star with flare, film grain */
+const W=1600,H=900,Y=430,FS=300;
+const sky=document.getElementById('sky');
+sky.innerHTML=`<defs>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .55"/></feComponentTransfer></filter>
+<filter id="tex" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="5"/><feColorMatrix type="saturate" values="0" result="g"/><feBlend in="SourceGraphic" in2="g" mode="overlay" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in"/></filter>
+<filter id="hal" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="14" result="bl">${anim(`<animate attributeName="stdDeviation" values="10;24;10" dur="5s" repeatCount="indefinite"/>`)}</feGaussianBlur><feFlood flood-color="#ffd2ae" flood-opacity=".75">${anim(`<animate attributeName="flood-opacity" values=".55;.95;.55" dur="5s" repeatCount="indefinite"/>`)}</feFlood><feComposite in2="bl" operator="in" result="h"/><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="tight"/><feFlood flood-color="#fff6ea" flood-opacity=".7"/><feComposite in2="tight" operator="in" result="t"/><feMerge><feMergeNode in="h"/><feMergeNode in="h"/><feMergeNode in="t"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="bloom" x="-300%" y="-300%" width="700%" height="700%"><feGaussianBlur stdDeviation="10" result="a"/><feGaussianBlur in="SourceGraphic" stdDeviation="30" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="a"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="5" result="a"/><feFlood flood-color="#fff" flood-opacity=".8"/><feComposite in2="a" operator="in" result="w"/><feMerge><feMergeNode in="w"/><feMergeNode in="w"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="pearl" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1600" y2="400" spreadMethod="reflect"><stop offset="0" stop-color="#fffaf0"/><stop offset=".2" stop-color="#d4ece8"/><stop offset=".4" stop-color="#fbe0e6"/><stop offset=".6" stop-color="#fff1cf"/><stop offset=".8" stop-color="#cfe0ef"/><stop offset="1" stop-color="#fffaf0"/>${anim(`<animateTransform attributeName="gradientTransform" type="translate" values="-800 0;800 0;-800 0" dur="16s" repeatCount="indefinite"/>`)}</linearGradient>
+<linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1600" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".44" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset=".56" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>${anim(`<animateTransform attributeName="gradientTransform" type="translate" values="-1100 0;1100 0" dur="7s" repeatCount="indefinite"/>`)}</linearGradient>
+<radialGradient id="flare"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".25" stop-color="#ffe6c8" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<g id="field"></g>
+<g id="mark">
+ ${dust(190,58,[200,Y-FS*.9,1400,Y+60])}
+ <text x="${W/2}" y="${Y-FS*.8}" text-anchor="middle" font-family="Jost, sans-serif" font-size="34" font-weight="500" letter-spacing="16" fill="#fffaf0" opacity=".92">STUDIO</text>
+ <g filter="url(#hal)"><text id="word" x="${W/2}" y="${Y}" text-anchor="middle" font-family="'Bodoni Moda', serif" font-weight="500" font-size="${FS}" letter-spacing="-7" fill="url(#pearl)" filter="url(#tex)">sk<tspan>ı</tspan>mmer</text></g>
+ <text x="${W/2}" y="${Y}" text-anchor="middle" font-family="'Bodoni Moda', serif" font-weight="500" font-size="${FS}" letter-spacing="-7" fill="url(#sweep)">skımmer</text>
+ ${glints(4,64,[300,Y-FS*.7,1300,Y],.16,.24)}
+ <g id="star" transform="translate(${W/2} ${Y-FS*.66})">
+  <ellipse rx="760" ry="18" fill="url(#flare)">${anim(`<animate attributeName="rx" values="560;860;560" dur="5s" repeatCount="indefinite"/>`)}</ellipse><ellipse rx="14" ry="240" fill="url(#flare)" opacity=".55"/><circle r="140" fill="url(#flare)" opacity=".6"/>
+  <g opacity=".7"><path d="${STAR}" transform="rotate(45) scale(.42)" fill="#fffaf0" filter="url(#bloom)"/>${anim(`<animateTransform attributeName="transform" type="rotate" values="0;360" dur="24s" repeatCount="indefinite"/>`)}</g>
+  <g><path d="${STAR}" transform="scale(.7)" fill="#fffdf7" filter="url(#bloom)"/>${anim(`<animateTransform attributeName="transform" type="scale" values="1;1.18;.94;1" dur="3.2s" repeatCount="indefinite"/>`)}</g>
+ </g>
+</g>
+<rect width="${W}" height="${H}" filter="url(#grain)" style="mix-blend-mode:overlay"/><rect width="${W}" height="${H}" filter="url(#grain)" opacity=".3"/>`;
+document.getElementById('field').innerHTML=dust(230,13,[0,0,W,H])+glints(3,97,[100,100,1500,800],.1,.16);
+
+/* keep the wordmark fully visible: scale it to the visible part of the sky (slice crops the sides on narrow screens) and lift it above the text */
+const mk=document.getElementById('mark');
+const place=()=>{const r=sky.getBoundingClientRect();if(!r.width)return;const sc=Math.max(r.width/W,r.height/H);const visW=r.width/sc,visH=r.height/sc;const k=Math.min(.9,(visW*.9)/1250);const topVis=(H-visH)/2;const frac=visW/visH>1.1?.5:.36;const T=topVis+frac*visH-k*Y;mk.setAttribute('transform',`translate(${W/2} ${T.toFixed(1)}) scale(${k.toFixed(3)}) translate(${-W/2} 0)`)};
+new ResizeObserver(place).observe(sky);
+
+/* star exactly over the dotless i */
+const fit=()=>{try{const w=document.getElementById('word');const a=w.getStartPositionOfChar(2),b=w.getEndPositionOfChar(2);document.getElementById('star').setAttribute('transform',`translate(${((a.x+b.x)/2).toFixed(1)} ${Y-FS*.66})`)}catch(e){}};
+(document.fonts?document.fonts.ready:Promise.resolve()).then(fit);
+
+/* nav turns solid after the hero */
+const nav=document.getElementById('nav');
+new IntersectionObserver(([e])=>nav.classList.toggle('solid',!e.isIntersecting),{rootMargin:'-80px 0px 0px 0px'}).observe(document.querySelector('.hero h1'));
+
+const cp=document.getElementById('cp'),cpm=document.getElementById('cpm');
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('freddie@studioskimmer.se');cpm.textContent='Adressen är kopierad.'}catch(e){cpm.textContent='Kopiera adressen ovan: freddie@studioskimmer.se'}});
+}
+</script>
+<script>
+
+const goals=[
+ {t:'Jag vet inte var jag ska börja',i:0,a:'Börja med <b>Genomlysning</b>. Du får de tio saker som ger mest.'},
+ {t:'Få ordning på grunderna',i:1,a:'<b>Kom igång</b> sätter Google-profil, spårning och nyhetsbrev på plats.'},
+ {t:'Synas mer, varje månad',i:2,a:'<b>Synlighet</b> ger inlägg, nyhetsbrev och kampanjer löpande.'},
+ {t:'Fler nya kunder',i:3,a:'<b>Tillväxt</b> lägger till annonser och automatiska mejlflöden.'}
+];
+const pkH=document.querySelector('#paket .head');
+pkH.insertAdjacentHTML('afterend','<div class="goal"><span class="caps" style="color:var(--himmel)">Snabbguide</span><h3>Vad vill du uppnå?</h3><div class="chips">'+goals.map((g,j)=>'<button type="button" aria-pressed="false" data-j="'+j+'">'+g.t+'</button>').join('')+'</div><p class="ans" aria-live="polite">Välj ett mål så visar vi vilket paket som passar.</p></div>');
+const dets=[...document.querySelectorAll('#pk details')];
+const fab=document.createElement('a');fab.className='fab';fab.href='mailto:freddie@studioskimmer.se?subject=Genomlysning';fab.innerHTML='<span><small>Börja här</small><b>Genomlysning · 3 900 kr</b></span><span class="go">→</span>';document.body.appendChild(fab);
+document.querySelectorAll('.goal button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.goal button').forEach(o=>o.setAttribute('aria-pressed',o===b));
+ const g=goals[b.dataset.j];document.querySelector('.goal .ans').innerHTML=g.a;
+ document.querySelectorAll('.v6 .rec').forEach(r=>r.remove());
+ dets.forEach((d,k)=>d.open=(k===g.i));
+ dets[g.i].querySelector('h3').insertAdjacentHTML('beforeend','<span class="rec">Passar dig</span>');
+ const n=dets[g.i].querySelector('h3').firstChild.textContent.trim(),p=dets[g.i].querySelector('.price').textContent.trim();
+ fab.querySelector('small').textContent='Ditt paket';fab.querySelector('b').textContent=n+' · '+p;fab.href='mailto:freddie@studioskimmer.se?subject='+encodeURIComponent(n);
+ setTimeout(()=>dets[g.i].scrollIntoView({behavior:'smooth',block:'center'}),120);
+}));
+new IntersectionObserver(([e])=>fab.classList.toggle('show',!e.isIntersecting)).observe(document.querySelector('.hero'));
+
+</script>
+<script>
+const cp2=document.getElementById('cp2'),cpm2=document.getElementById('cpm2');
+cp2.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('freddie@studioskimmer.se');cpm2.textContent='Adressen är kopierad.'}catch(e){cpm2.textContent='Kopiera adressen ovan: freddie@studioskimmer.se'}});
+</script>
+</body>
+</html>
