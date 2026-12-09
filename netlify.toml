@@ -1,0 +1,14 @@
+# Studio Skimmer – statisk sajt, ingen build
+[build]
+  publish = "."
+
+# Typsnitt och bilder ändras sällan: låt webbläsaren cacha dem länge
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/bilder/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
