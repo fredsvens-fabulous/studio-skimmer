@@ -89,7 +89,7 @@ footer a{text-decoration:none}
 .pkbox ul{margin:0;padding-left:18px;color:rgba(255,250,240,.9)}
 .pkbox .alt{border-top:1px solid rgba(255,250,240,.3);padding-top:12px;margin:0;color:rgba(255,250,240,.9)}
 .pkbox .btn.main{background:var(--pearl);color:var(--ink);border-color:var(--pearl);justify-self:start}
-.wallsec{padding-bottom:clamp(24px,3vw,40px)}
+.wallsec{padding-bottom:clamp(28px,4vw,56px)}.wallsec .wall{padding-top:0}.intro.solo{padding-bottom:clamp(20px,3vw,36px)}.intro.solo .wrap{grid-template-columns:1fr}.intro.solo .txt{max-width:40em}
 .fl{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
 .fl button{font:500 15px/1 "Jost",sans-serif;padding:12px 18px;border-radius:999px;border:1px solid rgba(29,42,44,.25);background:transparent;color:var(--ink);cursor:pointer;min-height:44px}
 .fl button[aria-pressed=true]{background:linear-gradient(180deg,#2a78a8,#4f93b9);color:var(--pearl);border-color:transparent}
