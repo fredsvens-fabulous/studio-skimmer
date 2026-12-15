@@ -102,6 +102,8 @@ footer a{text-decoration:none}
 .bw{flex:none;margin:0;scroll-snap-align:start;width:420px;display:grid;gap:10px}.bw figcaption,.bq figcaption{font-size:14px;color:var(--mute)}
 .bq{flex:none;margin:0;scroll-snap-align:start;width:260px;display:grid;gap:10px}.bq img{width:100%;height:auto;border-radius:18px;box-shadow:0 18px 36px -22px rgba(29,42,44,.45)}
 @media(max-width:600px){.bw{width:300px}.bq{width:200px}.dev{padding-right:60px}.ph{border-width:5px;border-radius:20px}}
+.pmc{flex:none;margin:0;scroll-snap-align:start;display:grid;gap:8px}.pmc img{height:clamp(240px,28vw,380px);width:auto;border-radius:14px;box-shadow:0 18px 36px -22px rgba(29,42,44,.45)}.pmc figcaption{font-size:13px;color:var(--mute)}
+@media(max-width:600px){.pmc img{height:240px}}
 .hint{margin:6px 0 0;font-size:14px;color:var(--mute)}
 .ml{flex:none;margin:0;scroll-snap-align:start;display:grid;gap:10px;width:280px}
 .mf{border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 18px 36px -22px rgba(29,42,44,.45);border:1px solid var(--line)}
