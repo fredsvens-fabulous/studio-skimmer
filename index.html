@@ -262,6 +262,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
  .arches{display:none}
 }
 .v6 .t{display:grid;gap:6px}
+.v6 .kl{color:var(--himmel);font-size:11.5px}.v6 details[open] .kl{color:rgba(255,250,240,.85)}
 .v6 .t .s{font-size:clamp(15px,1.3vw,17px);color:var(--mute)}
 .v6 details[open] .t .s{color:rgba(255,250,240,.88)}
 .cards .rm{font:500 11.5px/1 "Jost",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--himmel)}
@@ -399,15 +400,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <script>
 {
 const P=[
- {n:"Glansmätning",k:"Engång",p:"3 900 kr",u:"",img:"parla",f:["Förbättringar","Åtgärder"],s:"Vi går igenom allt och säger vad som ger mest.",l:["Genomgång av hemsida, Google-profil, sociala medier, annonser och mejl","Tio prioriterade åtgärder","45 minuters genomgång"]},
- {n:"Grundering",k:"Engång",p:"från 12 000 kr",u:"",img:"kuvert",f:["Tracking","Kundkonvertering","Nya kunder","CRM"],s:"Grunderna på plats, en gång för alla.",l:["Google-profil och Meta Business","Spårning med pixel och GA4","Nyhetsbrevsformulär och välkomstmejl","Inläggsplan för en månad"]},
- {n:"Sidenglans",k:"Löpande",p:"från 6 000 kr",u:"/mån",img:"spegel",f:["Sociala medier","Nyhetsbrev","Kampanjer","Lojalitet"],h:1,s:"Inlägg, nyhetsbrev och kampanjer varje månad.",l:["8–12 inlägg i månaden","Ett nyhetsbrev i månaden","En kampanj eller tävling per kvartal","Månadsrapport"]},
- {n:"Högglans",k:"Löpande",p:"från 12 000 kr",u:"/mån",img:"byst",f:["Annonser","Nya kunder","Automation","Skalning"],s:"Allt i Sidenglans, plus annonser och mejlflöden.",l:["Allt i Sidenglans","Meta- och Google-annonser","Automatiska mejlflöden","Kampanjplanering"]}
+ {n:"Glansmätning",c:"Genomgång",k:"Engång",p:"3 900 kr",u:"",img:"parla",f:["Förbättringar","Åtgärder"],s:"Vi går igenom allt och säger vad som ger mest.",l:["Genomgång av hemsida, Google-profil, sociala medier, annonser och mejl","Tio prioriterade åtgärder","45 minuters genomgång"]},
+ {n:"Grundering",c:"Uppstart",k:"Engång",p:"från 12 000 kr",u:"",img:"kuvert",f:["Tracking","Kundkonvertering","Nya kunder","CRM"],s:"Grunderna på plats, en gång för alla.",l:["Google-profil och Meta Business","Spårning med pixel och GA4","Nyhetsbrevsformulär och välkomstmejl","Inläggsplan för en månad"]},
+ {n:"Sidenglans",c:"Synas varje månad",k:"Löpande",p:"från 6 000 kr",u:"/mån",img:"spegel",f:["Sociala medier","Nyhetsbrev","Kampanjer","Lojalitet"],h:1,s:"Inlägg, nyhetsbrev och kampanjer varje månad.",l:["8–12 inlägg i månaden","Ett nyhetsbrev i månaden","En kampanj eller tävling per kvartal","Månadsrapport"]},
+ {n:"Högglans",c:"Växa varje månad",k:"Löpande",p:"från 12 000 kr",u:"/mån",img:"byst",f:["Annonser","Nya kunder","Automation","Skalning"],s:"Allt i Sidenglans, plus annonser och mejlflöden.",l:["Allt i Sidenglans","Meta- och Google-annonser","Automatiska mejlflöden","Kampanjplanering"]}
 ];
 const pill=x=>`<span class="pill ${x.k==='Löpande'?'run':''}">${x.k}</span>`;
 const price=x=>`${x.p}${x.u?` <small>${x.u}</small>`:''}`;
 const li=x=>x.l.map(i=>`<li>${i}</li>`).join('');
-document.getElementById('pk').innerHTML=P.map((x,i)=>`<details ${i===0&&matchMedia('(min-width:761px)').matches?'open':''}><summary><span class="n">0${i+1}</span><div class="t"><h3>${x.n}</h3><p class="s">${x.s}</p></div><span class="price">${price(x)}</span><span class="pm" aria-hidden="true">+</span></summary><div class="body"><span></span><div>${pill(x)}<div class="focus"><span class="caps">Fokus på</span>${x.f.map(t=>`<span class="fp">${t}</span>`).join('')}</div><ul>${li(x)}</ul></div><img src="bilder/${x.img}.jpg" alt="" width="1000" height="1250" loading="lazy"></div></details>`).join('');
+document.getElementById('pk').innerHTML=P.map((x,i)=>`<details ${i===0&&matchMedia('(min-width:761px)').matches?'open':''}><summary><span class="n">0${i+1}</span><div class="t"><span class="caps kl">${x.c}</span><h3>${x.n}</h3><p class="s">${x.s}</p></div><span class="price">${price(x)}</span><span class="pm" aria-hidden="true">+</span></summary><div class="body"><span></span><div>${pill(x)}<div class="focus"><span class="caps">Fokus på</span>${x.f.map(t=>`<span class="fp">${t}</span>`).join('')}</div><ul>${li(x)}</ul></div><img src="bilder/${x.img}.jpg" alt="" width="1000" height="1250" loading="lazy"></div></details>`).join('');
 
 
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
