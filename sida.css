@@ -92,6 +92,13 @@ footer a{text-decoration:none}
 .pkbox ul{margin:0;padding-left:18px;color:rgba(255,250,240,.9)}
 .pkbox .alt{border-top:1px solid rgba(255,250,240,.3);padding-top:12px;margin:0;color:rgba(255,250,240,.9)}
 .pkbox .btn.main{background:var(--pearl);color:var(--ink);border-color:var(--pearl);justify-self:start}
+.hint{margin:6px 0 0;font-size:14px;color:var(--mute)}
+.ml{flex:none;margin:0;scroll-snap-align:start;display:grid;gap:10px;width:280px}
+.mf{border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 18px 36px -22px rgba(29,42,44,.45);border:1px solid var(--line)}
+.mh{display:flex;align-items:center;gap:8px;padding:10px 12px;font-size:13px;border-bottom:1px solid #eee;color:#111}.mh .av{width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#6c2bd9,#ffd400)}.mh small{margin-left:auto;color:#777}
+.mb{max-height:480px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}.mb img{display:block;width:100%;height:auto}
+.ml .pl{font:500 11px/1 "Jost",sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--himmel)}.ml figcaption{display:grid;gap:6px}.ml .cp{font-size:14px;color:var(--mute);line-height:1.4}
+@media(max-width:600px){.ml{width:250px}.mb{max-height:420px}}
 .wallsec{padding-bottom:clamp(28px,4vw,56px)}.wallsec .wall{padding-top:16px}.intro.solo{padding-bottom:clamp(20px,3vw,36px)}.intro.solo .wrap{grid-template-columns:1fr}.intro.solo .txt{max-width:40em}
 .fl{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
 .fl button{font:500 15px/1 "Jost",sans-serif;padding:12px 18px;border-radius:999px;border:1px solid rgba(29,42,44,.25);background:transparent;color:var(--ink);cursor:pointer;min-height:44px}
