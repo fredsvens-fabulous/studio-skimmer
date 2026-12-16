@@ -5,3 +5,4 @@ wrangler.jsonc
 README.md
 netlify.toml
 node_modules
+.wrangler
