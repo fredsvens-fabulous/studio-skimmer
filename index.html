@@ -204,6 +204,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .navcta{font:600 12px/1 "Jost",sans-serif;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;padding:12px 18px;border-radius:999px;border:1px solid currentColor;transition:background .2s,color .2s}
 #nav.solid .navcta{background:var(--ink);color:var(--pearl);border-color:var(--ink)}
 #nav .wrap{flex-wrap:nowrap}#nav ul{flex:1;justify-content:flex-end;margin-right:18px}
+@media(min-width:761px){#nav ul{flex-wrap:nowrap;gap:0 clamp(14px,1.7vw,24px)}#nav ul a{white-space:nowrap;letter-spacing:clamp(.16em,.22vw,.3em)}#nav .navcta{white-space:nowrap}}
+@media(min-width:761px) and (max-width:1120px){#meny li:nth-child(2),#meny li:nth-child(5){display:none}}
 @media(max-width:760px){.navcta{padding:10px 14px;font-size:11px;white-space:nowrap;flex-shrink:0;margin-left:auto}}
 @media(max-width:760px){.hero{min-height:min(72svh,640px);padding-bottom:36px}.hero .inner{gap:18px}.hero .ctas{justify-content:center}}
 @media(max-width:600px){
@@ -409,7 +411,7 @@ const P=[
 const pill=x=>`<span class="pill ${x.k==='Löpande'?'run':''}">${x.k}</span>`;
 const price=x=>`${x.p}${x.u?` <small>${x.u}</small>`:''}`;
 const li=x=>x.l.map(i=>`<li>${i}</li>`).join('');
-document.getElementById('pk').innerHTML=P.map((x,i)=>`<details ${i===0&&matchMedia('(min-width:761px)').matches?'open':''}><summary><span class="n">0${i+1}</span><div class="t"><span class="caps kl">${x.c}</span><h3>${x.n}</h3><p class="s">${x.s}</p></div><span class="price">${price(x)}</span><span class="pm" aria-hidden="true">+</span></summary><div class="body"><span></span><div>${pill(x)}<div class="focus"><span class="caps">Fokus på</span>${x.f.map(t=>`<span class="fp">${t}</span>`).join('')}</div><ul>${li(x)}</ul></div><img src="bilder/${x.img}.jpg" alt="" width="1000" height="1250" loading="lazy"></div></details>`).join('');
+document.getElementById('pk').innerHTML=P.map((x,i)=>`<details ${i===0&&matchMedia('(min-width:761px)').matches?'open':''}><summary><span class="n">0${i+1}</span><div class="t"><span class="caps kl">${x.c} · ${x.k}</span><h3>${x.n}</h3><p class="s">${x.s}</p></div><span class="price">${price(x)}</span><span class="pm" aria-hidden="true">+</span></summary><div class="body"><span></span><div><div class="focus"><span class="caps">Fokus på</span>${x.f.map(t=>`<span class="fp">${t}</span>`).join('')}</div><ul>${li(x)}</ul></div><img src="bilder/${x.img}.jpg" alt="" width="1000" height="1250" loading="lazy"></div></details>`).join('');
 
 
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
