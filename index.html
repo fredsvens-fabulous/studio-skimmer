@@ -133,7 +133,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .cards .ph{aspect-ratio:4/5;border-radius:18px;overflow:hidden}
 .cards img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .cards figure:hover img{transform:scale(1.04)}
-.cards figcaption{display:grid;gap:8px}
+.cards figcaption{display:grid;gap:8px;grid-template-rows:auto 1fr auto}.cards figure{display:grid;grid-template-rows:auto 1fr}
 .cards p,.more p{color:var(--mute)}
 .more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 40px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
 .more div{display:grid;gap:6px}
@@ -268,7 +268,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .v6 .kl{color:var(--himmel);font-size:11.5px}.v6 details[open] .kl{color:rgba(255,250,240,.85)}
 .v6 .t .s{font-size:clamp(15px,1.3vw,17px);color:var(--mute)}
 .v6 details[open] .t .s{color:rgba(255,250,240,.88)}
-.cards .rm{justify-self:start;display:inline-flex;align-items:center;gap:10px;margin-top:6px;min-height:42px;padding:0 20px;border-radius:999px;background:var(--himmel);color:var(--pearl);font:600 12px/1 "Jost",sans-serif;letter-spacing:.3em;text-transform:uppercase;box-shadow:0 6px 18px rgba(47,127,174,.25);transition:background .2s,transform .2s,box-shadow .2s}.cards figure:hover .rm,.cards figure:focus-within .rm{background:var(--ink);transform:translateY(-1px);box-shadow:0 8px 22px rgba(29,42,44,.25)}
+.cards .rm{position:relative;z-index:2;text-decoration:none;justify-self:start;display:inline-flex;align-items:center;gap:10px;margin-top:6px;min-height:42px;padding:0 20px;border-radius:999px;background:var(--himmel);color:var(--pearl);font:600 12px/1 "Jost",sans-serif;letter-spacing:.3em;text-transform:uppercase;box-shadow:0 6px 18px rgba(47,127,174,.25);transition:background .2s,transform .2s,box-shadow .2s}.cards figure:hover .rm,.cards figure:focus-within .rm{background:var(--ink);transform:translateY(-1px);box-shadow:0 8px 22px rgba(29,42,44,.25)}
 .ehl{margin-top:28px;color:var(--mute)}.ehl a{color:var(--himmel)}
 .fade{background:linear-gradient(180deg,#b3ccd2 0%,#bcd0d2 12%,#c8d5d0 26%,#d5dacd 42%,#e0dfd0 60%,var(--linne) 82%);margin-top:-1px}
 </style>
@@ -302,10 +302,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <p class="lead">Annonser i Meta och Google, sociala medier, hemsidor och nyhetsbrev för mindre företag och e-handlare. Vi tar hand om allt, så att du kan lägga tiden på ditt företag.</p>
   </div>
   <div class="cards">
-    <figure><div class="ph"><img src="bilder/affisch.jpg" alt="En blank affischtavla i ett vetefält där solen glimmar i hörnet" loading="lazy" width="1000" height="1250"></div><figcaption><h3><a href="/annonsering/">Annonsering</a></h3><p>Meta- och Google-annonser som når rätt personer, med spårning som visar vad varje krona gav.</p><span class="rm">Läs mer →</span></figcaption></figure>
-    <figure><div class="ph"><img src="bilder/pratbubbla.jpg" alt="En jättelik pratbubbla i pärlvit satin med en vallmo på toppen, på en sanddyn vid havet" loading="lazy" width="1000" height="1250"></div><figcaption><h3><a href="/sociala-medier/">Sociala medier</a></h3><p>Innehållsplan, inlägg och reels för Instagram, Facebook och TikTok. Tävlingar som faktiskt ger följare.</p><span class="rm">Läs mer →</span></figcaption></figure>
-    <figure><div class="ph"><img src="bilder/butiksfonster.jpg" alt="Ett fristående bågfönster som en liten butik i strandkanten, med en pärla i fönstret" loading="lazy" width="1000" height="1250"></div><figcaption><h3><a href="/hemsida/">Hemsida</a></h3><p>Snabba, snygga sidor som är lätta att hitta på Google och lätta att handla eller boka på.</p><span class="rm">Läs mer →</span></figcaption></figure>
-    <figure><div class="ph"><img src="bilder/brevlada.jpg" alt="En brevlåda i ett vallmofält där satinkuvert flyger ut mot himlen" loading="lazy" width="1000" height="1250"></div><figcaption><h3><a href="/nyhetsbrev-crm/">Mejl och CRM</a></h3><p>Nyhetsbrev och automatiska flöden: välkomstmejl, påminnelser om kundvagnen och tack efter köp.</p><span class="rm">Läs mer →</span></figcaption></figure>
+    <figure><div class="ph"><img src="bilder/affisch.jpg" alt="En blank affischtavla i ett vetefält där solen glimmar i hörnet" loading="lazy" width="1000" height="1250"></div><figcaption><h3><a href="/annonsering/">Annonsering</a></h3><p>Meta- och Google-annonser som når rätt personer, med spårning som visar vad varje krona gav.</p><a class="rm" href="/annonsering/">Läs mer →</a></figcaption></figure>
+    <figure><div class="ph"><img src="bilder/pratbubbla.jpg" alt="En jättelik pratbubbla i pärlvit satin med en vallmo på toppen, på en sanddyn vid havet" loading="lazy" width="1000" height="1250"></div><figcaption><h3><a href="/sociala-medier/">Sociala medier</a></h3><p>Inlägg, reels och tävlingar för Instagram, Facebook och TikTok, med en plan för varje månad.</p><a class="rm" href="/sociala-medier/">Läs mer →</a></figcaption></figure>
+    <figure><div class="ph"><img src="bilder/butiksfonster.jpg" alt="Ett fristående bågfönster som en liten butik i strandkanten, med en pärla i fönstret" loading="lazy" width="1000" height="1250"></div><figcaption><h3><a href="/hemsida/">Hemsida</a></h3><p>Snabba, snygga sidor som syns på Google och gör det lätt för kunden att handla eller boka.</p><a class="rm" href="/hemsida/">Läs mer →</a></figcaption></figure>
+    <figure><div class="ph"><img src="bilder/brevlada.jpg" alt="En brevlåda i ett vallmofält där satinkuvert flyger ut mot himlen" loading="lazy" width="1000" height="1250"></div><figcaption><h3><a href="/nyhetsbrev-crm/">Mejl och CRM</a></h3><p>Nyhetsbrev och automatiska flöden: välkomstmejl, påminnelser om kundvagnen och tack efter köp.</p><a class="rm" href="/nyhetsbrev-crm/">Läs mer →</a></figcaption></figure>
   </div>
   <p class="ehl">Driver du e-handel? <a href="/e-handel/">Så hjälper vi webbutiker att sälja mer</a>.</p>
 </div></section>
