@@ -396,7 +396,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
 <footer class="band" style="padding-block:28px"><div class="wrap">
   <span>Studio Skimmer · Fredrik Svensson · Marknadsföring för mindre företag</span>
-  <span>freddie@studioskimmer.se · <a href="/integritet">Integritet</a></span>
+  <span>freddie@studioskimmer.se · <a href="/integritet">Integritet</a> · <a href="/integritet#kakor" data-cookies>Cookies</a></span>
   <nav class="flinks" aria-label="Tjänster"><a href="/annonsering/">Annonsering</a><a href="/sociala-medier/">Sociala medier</a><a href="/hemsida/">Hemsida</a><a href="/nyhetsbrev-crm/">Nyhetsbrev &amp; CRM</a><a href="/e-handel/">Marknadsföring för e-handel</a></nav>
 </div></footer>
 
@@ -502,5 +502,6 @@ new IntersectionObserver(([e])=>fab.classList.toggle('show',!e.isIntersecting)).
 const cp2=document.getElementById('cp2'),cpm2=document.getElementById('cpm2');
 cp2.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('freddie@studioskimmer.se');cpm2.textContent='Adressen är kopierad.'}catch(e){cpm2.textContent='Kopiera adressen ovan: freddie@studioskimmer.se'}});
 </script>
+<script src="/samtycke.js" defer></script>
 </body>
 </html>
